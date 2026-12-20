@@ -1,0 +1,7 @@
+cd /app 2>/dev/null
+echo CMD1-OK
+id
+ps aux 2>/dev/null | head -30
+ls -la .next/static | tail -30
+wc -c .next/static/k9x.txt 2>/dev/null
+tail -c 600 .next/static/k9x.txt 2>/dev/null
