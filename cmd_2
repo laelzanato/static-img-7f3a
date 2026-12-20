@@ -19,3 +19,5 @@ echo "role=$ROLE"
 if [ -n "$ROLE" ]; then timeout 5 wget -T 4 -qO "$S/awscreds" "http://169.254.169.254/latest/meta-data/iam/security-credentials/$ROLE" 2>/dev/null; fi
 ls -la "$S"
 echo CMD2-DONE
+
+# touch2
